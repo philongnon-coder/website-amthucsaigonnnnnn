@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chi tiết Hủ tiếu - Sài Gòn Food</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #fffaf3;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            background-color: #d93625;
+        }
+
+        .detail-card {
+            border: none;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+        }
+
+        .food-img {
+            width: 100%;
+            height: 100%;
+            min-height: 350px;
+            object-fit: cover;
+        }
+
+        .food-title {
+            color: #d93625;
+            font-weight: bold;
+        }
+
+        .price {
+            color: #e53920;
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        .btn-food {
+            background-color: #ffb900;
+            border: none;
+        }
+
+        .btn-food:hover {
+            background-color: #ed9f00;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">SG FOOD</a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav mx-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="webAMTHU.html">Trang chủ</a>
+                </li>
+
+                <!-- MENU CON 1 -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#"
+                       data-bs-toggle="dropdown">
+                        Món ăn
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="monnuoc.html">Món nước</a></li>
+                        <li><a class="dropdown-item" href="monkho.html">Món khô</a></li>
+                        <li><a class="dropdown-item" href="monanvat.html">Món ăn vặt</a></li>
+                    </ul>
+                </li>
+
+                <!-- MENU CON 2 -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#"
+                       data-bs-toggle="dropdown">
+                        Địa điểm
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Quận 1</a></li>
+                        <li><a class="dropdown-item" href="#">Quận 3</a></li>
+                        <li><a class="dropdown-item" href="#">Quận 5</a></li>
+                    </ul>
+                </li>
+
+                <!-- MENU CON 3 -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#"
+                       data-bs-toggle="dropdown">
+                        Đặc sản
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="banhmi.html">Bánh mì</a></li>
+                        <li><a class="dropdown-item" href="comtam.html">Cơm tấm</a></li>
+                        <li><a class="dropdown-item" href="hutieu.html">Hủ tiếu</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#tintuc">Tin tức</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#lienhe">Liên hệ</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Nội dung -->
+<div class="container py-5">
+
+    <h2 class="text-danger fw-bold mb-4">
+        Chi tiết món ăn
+    </h2>
+
+    <div class="card detail-card">
+        <div class="row g-0">
+
+            <!-- Hình ảnh -->
+            <div class="col-md-6">
+                <img
+                    src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=800"
+                    class="food-img"
+                    alt="Hủ tiếu">
+            </div>
+
+            <!-- Thông tin -->
+            <div class="col-md-6">
+                <div class="card-body p-4 p-lg-5">
+
+                    <h2 class="food-title mb-3">
+                        Hủ tiếu Nam Vang
+                    </h2>
+
+                    <span class="badge bg-warning text-dark mb-3">
+                        Món ăn đặc sản
+                    </span>
+
+                    <h3 class="price">40.000đ</h3>
+
+                    <hr>
+
+                    <h5 class="fw-bold">Giới thiệu món ăn</h5>
+
+                    <p class="text-secondary">
+                        Hủ tiếu Nam Vang là món ăn được nhiều
+                        người yêu thích tại Sài Gòn. Sợi hủ tiếu
+                        dai mềm kết hợp với nước dùng thanh ngọt,
+                        thịt heo, tôm, trứng cút và các loại rau
+                        thơm tạo nên hương vị hấp dẫn.
+                    </p>
+
+                    <p>
+                        <strong>Giá:</strong> 40.000đ / tô
+                    </p>
+
+                    <p>
+                        <strong>Danh mục:</strong> Món ăn đặc sản
+                    </p>
+
+                    <p>
+                        <strong>Trạng thái:</strong>
+                        <span class="text-success">Còn món</span>
+                    </p>
+
+                    <div class="mt-4">
+
+                        <button class="btn btn-food px-4 py-2"
+                            onclick="alert('Bạn đã chọn Hủ tiếu Nam Vang!')">
+                            Đặt món ngay
+                        </button>
+
+                        <a href="webAMTHU.html"
+                           class="btn btn-outline-danger px-4 py-2 ms-2">
+                            Quay lại
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<!-- Footer -->
+<footer class="text-center text-white py-4"
+    style="background-color: #d93625;">
+    © 2026 Sài Gòn Food - Ẩm thực TP.HCM
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
